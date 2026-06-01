@@ -115,13 +115,6 @@ Actualmente enfoco mi carrera en tres frentes:
 - Español: nativo
 - Inglés: avanzado
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KenJes&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats de Kenneth" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KenJes&layout=compact&hide_border=true" alt="Lenguajes más usados" height="165" />
-</p>
-
 ## Hablemos
 
 Estoy abierto a colaboraciones, proyectos freelance, productos con IA, iniciativas educativas y oportunidades donde la tecnología pueda generar impacto real.
